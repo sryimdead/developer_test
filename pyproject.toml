@@ -1,3 +1,9 @@
+[project]
+name = "booking-service"
+version = "1.0.0"
+requires-python = ">=3.12,<3.14"
+description = "REST API для записи на встречи с асинхронным подтверждением"
+
 [tool.pytest.ini_options]
 asyncio_mode = "auto"
 testpaths = ["tests"]
